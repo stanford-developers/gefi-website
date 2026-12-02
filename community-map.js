@@ -120,6 +120,12 @@
         if (item.institution) card.append(paragraph(item.institution));
         card.append(paragraph(item.siteNames.join(' · '),'popup-city'));
         if (item.summary) card.append(paragraph(`Topic: ${item.summary}`,'popup-summary'));
+        if (item.url && /^https?:\/\//i.test(item.url)) {
+          const link = document.createElement('a');
+          link.href = item.url; link.target = '_blank'; link.rel = 'noopener noreferrer';
+          link.textContent = `${item.linkLabel || 'Learn more'} ↗`;
+          card.append(link);
+        }
       } else {
         card.append(paragraph(item.institution),paragraph(locationText(item),'popup-city'));
         card.append(window.GEFIMemberRoles.render(item));
