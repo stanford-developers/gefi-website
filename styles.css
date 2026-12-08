@@ -458,3 +458,6 @@ select:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 .ames-phone h3 { margin: 0 0 8px; }
 .ames-phone p { margin: 0 0 12px; }
 .ames-store-links { display: flex; flex-wrap: wrap; gap: 8px 24px; font-weight: 600; }
+
+.home-intro-copy .home-join { margin: 24px 0 0; }
+.home-join .working-group-cta { padding: 14px 25px; font-size: 1.08em; }
